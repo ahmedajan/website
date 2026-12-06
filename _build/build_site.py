@@ -27,6 +27,8 @@ CORE_STACK_PUBLIC = {
     "Business Analysis (Senior Business Analyst, ImransLab)",
     # Senior Accountant (Remote), The Luxe Group, and Accountant, AMICO BD (Ajan, Dec 6, 2026; R82 standing ask)
     "Accounting, Treasury & General Ledger (Senior Accountant (Remote), The Luxe Group; Accountant, AMICO BD)",
+    # Property Administrator and Bookkeeper, Gestion Immocapital Inc. (Ajan, Dec 6, 2026; R82 standing ask)
+    "Property Administration & Bookkeeping (Property Administrator and Bookkeeper, Gestion Immocapital Inc.)",
 }
 
 # Bullets that were already public and later got a job-posting fill-in added to the same line: the reviewed first
