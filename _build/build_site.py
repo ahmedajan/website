@@ -25,6 +25,8 @@ CORE_STACK_PUBLIC = {
     "Word Processing & Microsoft 365 (certificate)", "IT / Systems", "Tools",
     # Senior Business Analyst role, ImransLab (Ajan, Nov 27, 2026: "push the role to the website")
     "Business Analysis (Senior Business Analyst, ImransLab)",
+    # Senior Accountant (Remote), The Luxe Group, and Accountant, AMICO BD (Ajan, Dec 6, 2026; R82 standing ask)
+    "Accounting, Treasury & General Ledger (Senior Accountant (Remote), The Luxe Group; Accountant, AMICO BD)",
 }
 
 # Bullets that were already public and later got a job-posting fill-in added to the same line: the reviewed first
